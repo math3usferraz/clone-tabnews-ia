@@ -1,6 +1,6 @@
 # Curso.dev IA
 
-Página simples em Next.js 16.2.12 que exibe o nome Matheus.
+Implementação do tabnews.com.br para o curso.dev utilizando agentes de IA
 
 ## Executar localmente
 
