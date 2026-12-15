@@ -17,3 +17,11 @@ Acesse http://localhost:3000.
 npm.cmd run build
 npm.cmd run start
 ```
+
+## Qualidade de código
+
+```powershell
+npm.cmd run lint
+npm.cmd run format
+npm.cmd run format:check
+```
