@@ -39,7 +39,7 @@ export default function Home() {
       <div className="content">
         <p className="eyebrow">CURSO.DEV / IA</p>
         <h1>
-          Em construção<span className="period">.</span>
+          Em Construção<span className="period">.</span>
         </h1>
         <p className="description">
           Estamos neste exato momento reconstruindo o Tabnews, um lugar na
